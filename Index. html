@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Pericón - Tesoro Natural</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f3e8;
+    color: #394b32;
+}
+
+header {
+    background: #6b873e;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background: #40582e;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.contenedor {
+    max-width: 950px;
+    margin: auto;
+    padding: 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    margin: 22px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #d9d5c5;
+}
+
+h2 {
+    color: #66883e;
+    border-bottom: 2px solid #e8c84c;
+    padding-bottom: 8px;
+}
+
+img {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+li {
+    margin: 12px 0;
+}
+
+.frase {
+    background: #fff2bd;
+    padding: 20px;
+    border-left: 6px solid #d6ad36;
+    border-radius: 10px;
+    text-align: center;
+    font-style: italic;
+}
+
+footer {
+    background: #40582e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+<h1>EL PERICÓN</h1>
+<p>Una riqueza natural de Santiago Yeche</p>
+<p>Jocotitlán, Estado de México</p>
+</header>
+
+<!-- MENÚ -->
+<nav>
+<a href="#origen">Origen</a>
+<a href="#planta">Descripción</a>
+<a href="#usos">Usos</a>
+<a href="#cuidado">Conservación</a>
+</nav>
+
+<div class="contenedor">
+
+<!-- ORIGEN -->
+<div class="tarjeta" id="origen">
+<h2>Nombre y origen</h2>
+<p>
+El pericón es una planta aromática cuyo nombre
+científico es <strong><i>Tagetes lucida</i></strong>.
+Pertenece a la familia Asteraceae y es conocida
+por sus flores amarillas y su aroma característico.
+En México forma parte de la tradición relacionada
+con las plantas medicinales.
+</p>
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Peric%C3%B3n_%28Tagetes_lucida%29_83730.jpg"
+alt="Flores amarillas del pericón">
+</div>
+
+<!-- DESCRIPCIÓN -->
+<div class="tarjeta" id="planta">
+<h2>¿Cómo es el pericón?</h2>
+<p>
+Es una planta herbácea que crece de manera
+erecta. Sus hojas son alargadas, sus tallos
+son delgados y sus flores tienen un color
+amarillo intenso. También destaca por su
+agradable olor parecido al anís.
+</p>
+
+<ul>
+<li>Hojas verdes y estrechas.</li>
+<li>Flores pequeñas y amarillas.</li>
+<li>Tallos delgados y ramificados.</li>
+<li>Aroma natural y agradable.</li>
+<li>Puede crecer en lugares soleados.</li>
+</ul>
+</div>
+
+<!-- COMUNIDAD -->
+<div class="tarjeta">
+<h2>El pericón en Santiago Yeche</h2>
+<p>
+Santiago Yeche pertenece al municipio de
+Jocotitlán, Estado de México. En esta región
+es importante conocer las plantas que forman
+parte de la riqueza natural y de los conocimientos
+tradicionales de las comunidades.
+</p>
+
+<p>
+El pericón representa una oportunidad para
+aprender sobre la herbolaria mexicana y valorar
+las plantas que nos rodean.
+</p>
+</div>
+
+<!-- USOS -->
+<div class="tarjeta" id="usos">
+<h2>Usos tradicionales</h2>
+<p>
+En diferentes comunidades mexicanas, el pericón
+se ha utilizado tradicionalmente en preparaciones
+herbales.
+</p>
+
+<ul>
+<li>Para molestias digestivas.</li>
+<li>En remedios tradicionales para cólicos.</li>
+<li>Como planta aromática.</li>
+<li>En algunas preparaciones gastronómicas.</li>
+<li>En prácticas culturales y ceremoniales.</li>
+</ul>
+
+<p>
+Estos usos pertenecen a la medicina tradicional
+y no sustituyen un tratamiento médico.
+</p>
+</div>
+
+<!-- IMPORTANCIA -->
+<div class="tarjeta">
+<h2>Importancia medicinal y cultural</h2>
+<p>
+El pericón es valioso porque conserva conocimientos
+que han pasado de generación en generación.
+Además, sus flores pueden atraer insectos
+polinizadores, contribuyendo a la biodiversidad.
+</p>
+</div>
+
+<!-- CONSERVACIÓN -->
+<div class="tarjeta" id="cuidado">
+<h2>¿Cómo podemos cuidarlo?</h2>
+<ul>
+<li>Evitar arrancar plantas innecesariamente.</li>
+<li>Respetar los lugares donde crece.</li>
+<li>Promover su cultivo responsable.</li>
+<li>No contaminar los espacios naturales.</li>
+<li>Compartir información sobre su conservación.</li>
+</ul>
+</div>
+
+<!-- ADVERTENCIA -->
+<div class="tarjeta">
+<h2>Advertencia sobre su consumo</h2>
+<p>
+Aunque tiene usos medicinales tradicionales,
+no se debe consumir sin orientación profesional.
+Las plantas también pueden presentar riesgos
+o interacciones con medicamentos.
+</p>
+</div>
+
+<!-- FRASE -->
+<div class="tarjeta">
+<h2>Mensaje final</h2>
+<div class="frase">
+"Conocer nuestras plantas es descubrir
+la riqueza de nuestra tierra y aprender
+a cuidar la naturaleza."
+</div>
+</div>
+
+</div>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+<h3>Santiago Yeche, Jocotitlán</h3>
+<p>Proyecto escolar: Plantas medicinales</p>
+<p>El Pericón - Tagetes lucida</p>
+<p>Autor: __________________</p>
+</footer>
+
+</body>
+</html>
